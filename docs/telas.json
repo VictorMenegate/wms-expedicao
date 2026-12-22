@@ -1,0 +1,10 @@
+{
+  "telas": [
+    { "nome": "inicio", "rota": "/" },
+    { "nome": "coleta", "rota": "/ondas/8" },
+    { "nome": "conferencia", "rota": "/conferencia/14" },
+    { "nome": "romaneio", "rota": "/romaneios/2" },
+    { "nome": "etiquetas", "rota": "/pedidos/3/etiquetas" },
+    { "nome": "tv", "rota": "/tv" }
+  ]
+}
